@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Velvet Flurry — A blog about media, society and modern life</title>
+  <meta name="description" content="A creative English blog featuring posts on media literacy, crime and punishment, technology, the environment and health." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,500;1,700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <span class="brand-logo"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C12.4 8 16 11.6 22 12C16 12.4 12.4 16 12 22C11.6 16 8 12.4 2 12C8 11.6 11.6 8 12 2Z"/></svg></span>
+        <span data-site-title>Velvet Flurry</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="#posts">Posts</a>
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme"></button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <main>
+    <section class="container hero">
+      <span class="eyebrow">English Blog Project</span>
+      <h1>Ideas worth <span class="accent">thinking</span> about</h1>
+      <p data-site-tagline>A blog about media, society and modern life.</p>
+    </section>
+
+    <div class="ornament" aria-hidden="true"><span class="mark">❦</span></div>
+
+    <!-- ===== Controls ===== -->
+    <section class="container" id="posts">
+      <div class="controls">
+        <div class="search-wrap">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+          <input
+            id="search"
+            class="search"
+            type="search"
+            placeholder="Search posts…"
+            aria-label="Search posts"
+          />
+        </div>
+        <div id="filters" class="filters" role="group" aria-label="Filter posts by topic"></div>
+      </div>
+
+      <!-- Cards are rendered here by main.js from posts.js -->
+      <div id="posts-grid" class="posts-grid"></div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <a class="brand" href="index.html">
+        <span class="brand-logo"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C12.4 8 16 11.6 22 12C16 12.4 12.4 16 12 22C11.6 16 8 12.4 2 12C8 11.6 11.6 8 12 2Z"/></svg></span>
+        <span data-site-title>Velvet Flurry</span>
+      </a>
+      <p>Written by <strong data-site-author>Juan Jose Villa Avendaño</strong> · © <span data-site-year>2026</span> · Built with HTML, CSS &amp; JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="assets/posts.js"></script>
+  <script src="assets/main.js"></script>
+</body>
+</html>
